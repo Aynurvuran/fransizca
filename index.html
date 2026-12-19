@@ -3740,7 +3740,7 @@ window.FA7SAHNE=Object.freeze({"12": {"svg": "<svg xmlns=\"http://www.w3.org/200
 /* ================= AKADEMİ: Dersler · Sınavlar · İlerleme =================
    İçerik: icerik/dersler (md), icerik/sinavlar (json, anahtarsız), icerik/ses (paketler).
    Teslimler ve değerlendirmeler gizli GitHub deposunda (Ayarlar: İlerleme sekmesi → Bağlantı). */
-const AKV='ebf8e6a598';
+const AKV='afad0b1912';
 let AD={view:'list'},AS={view:'list'},AI={view:'ana'},AKT=null,XASTRA=null;
 let YH_T=0;function yazmaHatasi(e){if(Date.now()-YH_T<60000)return;YH_T=Date.now();try{toast('Kaydedilemedi: bu cihazda yer kalmamış olabilir. Yazdığını kopyalayıp sakla.',true)}catch(x){}console.warn('localStorage',e)}
 const AKLS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){yazmaHatasi(e);return false}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
@@ -4653,7 +4653,10 @@ function xEO(EX,st,b){const sinav=EX.tur==='sinav',ts=b.gorevler,ti=Math.min(st.
     <div class="ak-rec" id="akrec">${done?`<div class="fb ok"><b>Kaydedildi</b><div class="small">${fmtT(done.sure)} konuşma</div></div><audio controls id="akpb"></audio>`:''}</div></div>`,
     bilgi:'Konuşma: görevi oku; hazır olunca kayda başla. Mikrofon izni gerekir.',
     dug:done?(!sinav?'<button class="btn" id="akredo">Yeniden kaydet</button>':'')+`<button class="big-btn" id="akeonx">${ti<ts.length-1?'Tâche suivante →':svSon(EX,st)}</button>`
-      :`<button class="big-btn" id="akeogo">${g.hazirlik?'Hazırlığa başla':'Kayda başla'}</button>`});
+      :`<button class="btn" id="akeoskip">Kaydetmeden geç</button><button class="big-btn" id="akeogo">${g.hazirlik?'Hazırlığa başla':'Kayda başla'}</button>`});
+  // mikrofon çalışmazsa sınav takılmasın: görev kayıtsız (boş) kalır, sonraki göreve ya da teslime geçilir
+  if($('akeoskip'))$('akeoskip').onclick=()=>{if(!confirm('Bu konuşma görevi kayıtsız (boş) kalacak. Geçilsin mi?'))return;
+    if(ti<ts.length-1){st.qi[b.id]=ti+1;xSave(st);render()}else{akStop();xNextSection(EX,st)}};
   if(done)IDB.get(EX.id+'/'+g.id).then(bl=>{const a=$('akpb');if(a&&bl)a.src=URL.createObjectURL(bl)});
   if($('akeonx'))$('akeonx').onclick=()=>{if(ti<ts.length-1){st.qi[b.id]=ti+1;xSave(st);render()}else{akStop();xNextSection(EX,st)}};
   if($('akredo'))$('akredo').onclick=async()=>{delete st.kayit[g.id];await IDB.del(EX.id+'/'+g.id);st.faz[g.id]='hazir';xSave(st);render()};
@@ -6831,5 +6834,5 @@ window.addEventListener('hashchange',()=>{
 });
 render();
 </script>
-<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js?v=ebf8e6a598').then(r=>{r.update()});let reloaded=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(reloaded)return;reloaded=true;try{if(typeof yenilemeUygun==='function'&&!yenilemeUygun())return}catch(e){}location.reload()})}</script>
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js?v=afad0b1912').then(r=>{r.update()});let reloaded=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(reloaded)return;reloaded=true;try{if(typeof yenilemeUygun==='function'&&!yenilemeUygun())return}catch(e){}location.reload()})}</script>
 </body></html>
