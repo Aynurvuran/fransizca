@@ -1750,7 +1750,7 @@ function makeQ(it){const c=byId[it.id];if(it.m==='mcfr'||it.m==='mcau')return {o
   return {}}
 
 /* ================= routing ================= */
-const AYAR={"ogrenci":"Aynur","cinsiyet":"kadin","github":"Aynurvuran","gizli_depo":"fransizca-calisma","claude_proje":"","chatgpt_proje":"","vapid_pub":"","yol":[]};
+const AYAR={"ogrenci":"Aynur","cinsiyet":"kadin","github":"Aynurvuran","gizli_depo":"fransizca-calisma","claude_proje":"","chatgpt_proje":"","vapid_pub":"","yol":[{"u":1,"fr":"Je me présente","tr":"Kendimi tanıtıyorum","seviye":"A1","konu":"Okunuş, özne zamirleri, être, olumsuz cümle","durum":"İşte kendini tanıtmak","sahne":{"no":14,"fr":"Bonjour, je suis la nouvelle analyste.","tr":"Merhaba, ben yeni analistim."}},{"u":2,"fr":"Chez moi","tr":"Evimde","seviye":"A1","konu":"Cinsiyet, çoğul, pas de, il y a, être mı avoir mı","durum":"Kiralık daire gezmek","sahne":{"no":16,"fr":"Il y a deux chambres et une grande cuisine.","tr":"İki yatak odası ve büyük bir mutfak var."}},{"u":3,"fr":"Ma semaine","tr":"Haftam","seviye":"A1","konu":"-ER fiilleri, sahiplik sıfatları, sayılar, saat","durum":"Randevu almak","sahne":{"no":11,"fr":"Mardi à dix heures et demie, c'est possible ?","tr":"Salı on buçukta olur mu?"}},{"u":4,"fr":"Ce week-end","tr":"Bu hafta sonu","seviye":"A1","konu":"aller, faire, venir; yer ve ülke edatları; yakın gelecek; soru kelimeleri","durum":"Plan yapmak, yol sormak","sahne":{"no":12,"fr":"Samedi, on va faire une randonnée.","tr":"Cumartesi yürüyüşe gideceğiz."}},{"u":5,"fr":"Au marché","tr":"Pazarda","seviye":"A1","konu":"vouloir, pouvoir, devoir; du / de la; miktar","durum":"Markette ve kafede istemek","sahne":{"no":15,"fr":"Je voudrais un kilo de pommes.","tr":"Bir kilo elma istiyorum."}},{"u":6,"fr":"Hier au travail","tr":"Dün işte","seviye":"A1","konu":"Geçmiş zaman: avoir ile, ortaçlar, olumsuz","durum":"Dünü anlatmak"},{"u":7,"fr":"Ma journée","tr":"Günüm","seviye":"A1","konu":"Geçmiş zaman: être ile, dönüşlü fiiller","durum":"Hafta sonunu anlatmak"},{"u":8,"fr":"Quand j'étais petite","tr":"Küçükken","seviye":"A1","konu":"imparfait; passé composé mı imparfait mi","durum":"Geçmişi anlatmak"},{"u":9,"fr":"Dans un magasin","tr":"Mağazada","seviye":"A1","konu":"İnsan tanımlama, sıfatlar, karşılaştırma","durum":"Mağazada alışveriş","sahne":{"no":13,"fr":"Vous avez une taille plus grande ?","tr":"Bir beden büyüğü var mı?"}},{"u":10,"fr":"Bilan A1","tr":"A1'i topluyoruz","seviye":"A1","konu":"Bağlaçlar, tarihler, uzun cevap","durum":"Doktorda; A1 bitiş sınavı"}]};
 // bilesenler.js
 (() => {
 'use strict';
@@ -3740,7 +3740,7 @@ window.FA7SAHNE=Object.freeze({"12": {"svg": "<svg xmlns=\"http://www.w3.org/200
 /* ================= AKADEMİ: Dersler · Sınavlar · İlerleme =================
    İçerik: icerik/dersler (md), icerik/sinavlar (json, anahtarsız), icerik/ses (paketler).
    Teslimler ve değerlendirmeler gizli GitHub deposunda (Ayarlar: İlerleme sekmesi → Bağlantı). */
-const AKV='afad0b1912';
+const AKV='659685a665';
 let AD={view:'list'},AS={view:'list'},AI={view:'ana'},AKT=null,XASTRA=null;
 let YH_T=0;function yazmaHatasi(e){if(Date.now()-YH_T<60000)return;YH_T=Date.now();try{toast('Kaydedilemedi: bu cihazda yer kalmamış olabilir. Yazdığını kopyalayıp sakla.',true)}catch(x){}console.warn('localStorage',e)}
 const AKLS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){yazmaHatasi(e);return false}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
@@ -6834,5 +6834,5 @@ window.addEventListener('hashchange',()=>{
 });
 render();
 </script>
-<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js?v=afad0b1912').then(r=>{r.update()});let reloaded=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(reloaded)return;reloaded=true;try{if(typeof yenilemeUygun==='function'&&!yenilemeUygun())return}catch(e){}location.reload()})}</script>
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js?v=659685a665').then(r=>{r.update()});let reloaded=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(reloaded)return;reloaded=true;try{if(typeof yenilemeUygun==='function'&&!yenilemeUygun())return}catch(e){}location.reload()})}</script>
 </body></html>
