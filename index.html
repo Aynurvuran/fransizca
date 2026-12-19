@@ -1665,7 +1665,11 @@ async function playClip(file,off,len,done){stopAudio();const tok=playTok;ctx();c
   const s=c.createBufferSource();s.buffer=b;s.connect(c.destination);s.onended=()=>{if(cur===s){cur=null;done&&done(true)}};cur=s;s.start(c.currentTime+0.05)}
 function cleanSay(t){t=String(t).replace(/…/g,'').trim();const m=t.match(/^(\S+)(?: \/ \S+)+ (.+)$/);t=m?m[1]+' '+m[2]:t.split(' / ')[0];return t.replace(/\((?:e|s|es)\)/g,'').replace(/\s+/g,' ').trim()}
 function hasAudio(t){return !!AIDX[cleanSay(t)]}
-function sayCard(t,slow,done){const e=AIDX[cleanSay(t)];if(!e){stopAudio();return}const u=e[0];if(slow&&e[3]!=null)playClip('a'+u+'s.mp3',e[3],e[4],done);else playClip('a'+u+'.mp3',e[1],e[2],done)}
+// hazır klibi olmayan kart (ör. hata defterinden gelen): cihazın Fransızca sesiyle oku
+function sayTts(t,slow,done){try{if(!('speechSynthesis' in window)){done&&done(false);return}speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(t),v=speechSynthesis.getVoices().find(x=>/^fr/i.test(x.lang));
+  if(v){u.voice=v;u.lang=v.lang}else u.lang='fr-FR';u.rate=slow?.7:.95;u.onend=()=>done&&done(true);u.onerror=()=>done&&done(false);speechSynthesis.speak(u)}catch(e){done&&done(false)}}
+function sayCard(t,slow,done){const e=AIDX[cleanSay(t)];if(!e){stopAudio();sayTts(cleanSay(t),slow,done);return}const u=e[0];if(slow&&e[3]!=null)playClip('a'+u+'s.mp3',e[3],e[4],done);else playClip('a'+u+'.mp3',e[1],e[2],done)}
 function sayStory(i,text,slow,done){const ix=SIDX[i];const e=(slow&&ix['1.4|'+text])||ix['1.0|'+text];if(!e){done&&done(false);return}playClip('s'+i+'.mp3',e[0],e[1],done)}
 async function audioTest(out){const L=[];const show=()=>{out.textContent=L.join('\n')};
   L.push('Cihaz: '+(IOS?'iPhone/iPad':'diğer')+(HAS_SESSION?' · oturum: '+navigator.audioSession.type:'')+' · yol: '+(USE_EL?'yedek (audio öğesi)':'Web Audio'));
@@ -3740,7 +3744,7 @@ window.FA7SAHNE=Object.freeze({"12": {"svg": "<svg xmlns=\"http://www.w3.org/200
 /* ================= AKADEMİ: Dersler · Sınavlar · İlerleme =================
    İçerik: icerik/dersler (md), icerik/sinavlar (json, anahtarsız), icerik/ses (paketler).
    Teslimler ve değerlendirmeler gizli GitHub deposunda (Ayarlar: İlerleme sekmesi → Bağlantı). */
-const AKV='659685a665';
+const AKV='04d695c441';
 let AD={view:'list'},AS={view:'list'},AI={view:'ana'},AKT=null,XASTRA=null;
 let YH_T=0;function yazmaHatasi(e){if(Date.now()-YH_T<60000)return;YH_T=Date.now();try{toast('Kaydedilemedi: bu cihazda yer kalmamış olabilir. Yazdığını kopyalayıp sakla.',true)}catch(x){}console.warn('localStorage',e)}
 const AKLS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){yazmaHatasi(e);return false}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
@@ -6834,5 +6838,5 @@ window.addEventListener('hashchange',()=>{
 });
 render();
 </script>
-<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js?v=659685a665').then(r=>{r.update()});let reloaded=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(reloaded)return;reloaded=true;try{if(typeof yenilemeUygun==='function'&&!yenilemeUygun())return}catch(e){}location.reload()})}</script>
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js?v=04d695c441').then(r=>{r.update()});let reloaded=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(reloaded)return;reloaded=true;try{if(typeof yenilemeUygun==='function'&&!yenilemeUygun())return}catch(e){}location.reload()})}</script>
 </body></html>
