@@ -32,7 +32,7 @@ Bu uygulama her şeyin tek yeri: kartlar, dersler, ödevler, sınavlar ve ilerle
 ## Yazarken
 
 - Fransızca klavyen yoksa kod kullan: `e/` = é, `e\` = è, `e^` = ê, `a\` = à, `c,` = ç. Aksan eksikliği puan kaybettirmez.
-- Örneklerde iki kişi sık geçer: **Aynur** (kadın) ve **Orhan** (erkek). Soruda "(Aynur)" yazıyorsa cevap dişil biçimdedir: *Je suis fatiguée.* "(Orhan)" yazıyorsa eril: *Je suis fatigué.*
+- Örneklerde iki kişi sık geçer: **Aynur** (kadın) ve **Murat** (erkek). Soruda "(Aynur)" yazıyorsa cevap dişil biçimdedir: *Je suis fatiguée.* "(Murat)" yazıyorsa eril: *Je suis fatigué.*
 
 ## TCF Canada'nın yapısı
 
