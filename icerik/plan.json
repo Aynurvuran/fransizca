@@ -2,15 +2,15 @@
  "aciklama": "Çalış ekranının planı. surum 2. durum: \"bekle\" (yeni ünite için \"geçelim\" bekleniyor; bekle listesi serbest öneri) ya da \"aktif\" (bolumler: [{id, ad, ozet, kart: [kart etiketi…], isler: [{id, tur, ad, ac, dk, not}]}]). Bölümler sırayla açılır. tur: ders | video | kelime | alistirma | kart | dinleme | konusma | odev | test | izle. ac: ders:<dosya.md>#bN ya da #kimlik | calisma:<id>#a[,b] | kart:<etiket,…> | sinav:<id> | oku | sayi | telaffuz | serbest:<ünite> | kart | claude:<senaryo ya da tam metin> | izle:<id>. kopru: true olan ilk bölüm köprüdür (kaynak/a2/KOPRU.md). Yayınlanan içerik bu dosyadaki unite değerine kadardır (derle.py): hazırlığı süren ünite plana yazılana kadar görünmez.",
  "surum": 2,
  "unite": 1,
- "baslik": "Ünite 1 · Je me présente: kendimi tanıtıyorum",
+ "baslik": "Unité 1 · Je me présente",
  "durum": "aktif",
- "ozet": "okunuş, kesme ve bağlama, özne zamirleri, tu / vous, être, olumsuz cümle; tanışma, ülkeler, iş ve meslekler; iş yerinde kendini tanıtmak",
- "not": "Bölümler sırayla açılır; istersen ileri bir bölümü erkenden açabilirsin. Her konuda önce videoyu izle, Fransızcaya dokunup sesli tekrar et. Ödev ve testi teslim edince Claude Code'da **\"bitti, bak\"** yaz.",
+ "ozet": "les sons, j' et la liaison, les pronoms, tu / vous, être, ne … pas ; les pays, le travail ; se présenter",
+ "not": "Bölümler sırayla açılır; istersen ileri bir bölümü erkenden açabilirsin. Regarde la vidéo, écoute, répète, puis **écris**. Ödev ve testi teslim edince Claude Code'da **\"bitti, bak\"** yaz.",
  "bolumler": [
   {
    "id": "u1b1",
-   "ad": "Sesler: Fransızca nasıl okunur?",
-   "ozet": "harf grupları, sessiz son harf, burun sesleri, r",
+   "ad": "Les sons du français",
+   "ozet": "les lettres muettes, ou, oi, eau, r",
    "kart": [
     "selam",
     "okunus"
@@ -19,47 +19,47 @@
     {
      "id": "u1-1a",
      "tur": "kelime",
-     "ad": "Yeni kelimeler: selamlaşma (dinle, tekrar et)",
+     "ad": "Nouveaux mots : dire bonjour",
      "ac": "ders:u01-je-me-presente.md#kelime",
      "dk": 15,
-     "not": "önce yalnız selamlaşma tablosu"
+     "not": "écoute et répète le premier tableau"
     },
     {
      "id": "u1-1b",
      "tur": "ders",
-     "ad": "Konu 1: okunuş kuralları",
+     "ad": "Leçon 1 : les sons",
      "ac": "ders:u01-je-me-presente.md#okunus",
      "dk": 30,
-     "not": "iki video + Kendini dene"
+     "not": "deux vidéos + À toi !"
     },
     {
      "id": "u1-1c",
      "tur": "alistirma",
-     "ad": "Çalışma kitabı A–B",
+     "ad": "Cahier A–B : j'écoute, j'écris",
      "ac": "calisma:u01-calisma#a,b",
      "dk": 15
     },
     {
      "id": "u1-1d",
      "tur": "kart",
-     "ad": "Selamlaşma ve okunuş kartları",
+     "ad": "Cartes : bonjour et les sons",
      "ac": "kart:selam,okunus",
      "dk": 15
     },
     {
      "id": "u1-1e",
      "tur": "dinleme",
-     "ad": "Sayı dinle (her gün 5 dk)",
+     "ad": "Écoute les nombres (sayı dinle, 5 dk)",
      "ac": "sayi",
      "dk": 5,
-     "not": "seviye sınavında sayılar zordu"
+     "not": "un peu chaque jour"
     }
    ]
   },
   {
    "id": "u1b2",
-   "ad": "Kesme ve bağlama",
-   "ozet": "j'habite, vous‿êtes, ils sont / ils‿ont",
+   "ad": "J'habite, vous‿êtes",
+   "ozet": "j', l', n' et la liaison",
    "kart": [
     "okunus"
    ],
@@ -67,31 +67,31 @@
     {
      "id": "u1-2a",
      "tur": "ders",
-     "ad": "Konu 2: kesme ve bağlama",
+     "ad": "Leçon 2 : j'habite, vous‿êtes",
      "ac": "ders:u01-je-me-presente.md#baglama",
      "dk": 20
     },
     {
      "id": "u1-2b",
      "tur": "alistirma",
-     "ad": "Çalışma kitabı C",
+     "ad": "Cahier C : j', l', n'",
      "ac": "calisma:u01-calisma#c",
      "dk": 15
     },
     {
      "id": "u1-2c",
      "tur": "dinleme",
-     "ad": "Okunuş köşesi: ses çiftleri",
+     "ad": "Écoute et répète : les paires de sons",
      "ac": "ders:u01-je-me-presente.md#telaffuz",
      "dk": 10,
-     "not": "kendini kaydet, karşılaştır"
+     "not": "enregistre-toi et compare"
     }
    ]
   },
   {
    "id": "u1b3",
-   "ad": "Özne zamirleri ve tu / vous",
-   "ozet": "je, tu, il, elle, on…; samimi mi kibar mı?",
+   "ad": "Les pronoms, tu ou vous",
+   "ozet": "je, tu, il, elle, on…",
    "kart": [
     "ozne"
    ],
@@ -99,29 +99,29 @@
     {
      "id": "u1-3a",
      "tur": "ders",
-     "ad": "Konu 3: özne zamirleri",
+     "ad": "Leçon 3 : je, tu, il, elle…",
      "ac": "ders:u01-je-me-presente.md#ozne",
      "dk": 20,
-     "not": "önce video"
+     "not": "d'abord la vidéo"
     },
     {
      "id": "u1-3b",
      "tur": "ders",
-     "ad": "Konu 4: tu mu, vous mu?",
+     "ad": "Leçon 4 : tu ou vous ?",
      "ac": "ders:u01-je-me-presente.md#tu_vous",
      "dk": 20
     },
     {
      "id": "u1-3c",
      "tur": "alistirma",
-     "ad": "Çalışma kitabı D–E",
+     "ad": "Cahier D–E : les pronoms, tu / vous",
      "ac": "calisma:u01-calisma#d,e",
      "dk": 20
     },
     {
      "id": "u1-3d",
      "tur": "kart",
-     "ad": "Zamir kartları",
+     "ad": "Cartes : les pronoms",
      "ac": "kart:ozne",
      "dk": 10
     }
@@ -129,8 +129,8 @@
   },
   {
    "id": "u1b4",
-   "ad": "être: olmak",
-   "ozet": "je suis… vous êtes (✗ voulez); kimlik ve ülkeler",
+   "ad": "Le verbe être",
+   "ozet": "je suis, vous êtes ; l'identité et les pays",
    "kart": [
     "etre",
     "kimlik",
@@ -140,29 +140,29 @@
     {
      "id": "u1-4a",
      "tur": "kelime",
-     "ad": "Yeni kelimeler: kimlik, ülkeler ve milliyetler",
+     "ad": "Nouveaux mots : l'identité, les pays",
      "ac": "ders:u01-je-me-presente.md#kelime",
      "dk": 20
     },
     {
      "id": "u1-4b",
      "tur": "ders",
-     "ad": "Konu 5: être",
+     "ad": "Leçon 5 : être",
      "ac": "ders:u01-je-me-presente.md#etre",
      "dk": 30,
-     "not": "önce video"
+     "not": "d'abord la vidéo"
     },
     {
      "id": "u1-4c",
      "tur": "alistirma",
-     "ad": "Çalışma kitabı F1–F2",
+     "ad": "Cahier F1–F2 : être",
      "ac": "calisma:u01-calisma#f1,f2",
      "dk": 20
     },
     {
      "id": "u1-4d",
      "tur": "kart",
-     "ad": "être, kimlik ve ülke kartları",
+     "ad": "Cartes : être, l'identité, les pays",
      "ac": "kart:etre,kimlik,ulke",
      "dk": 20
     }
@@ -170,8 +170,8 @@
   },
   {
    "id": "u1b5",
-   "ad": "Her cümlede bir fiil · İş ve meslekler",
-   "ozet": "Les enfants sont à la maison; meslekler",
+   "ad": "Une phrase, un verbe",
+   "ozet": "Les enfants sont à la maison ; les métiers",
    "kart": [
     "meslek"
    ],
@@ -179,46 +179,46 @@
     {
      "id": "u1-5a",
      "tur": "ders",
-     "ad": "Konu 6: fiilsiz cümle yok",
+     "ad": "Leçon 6 : une phrase, un verbe",
      "ac": "ders:u01-je-me-presente.md#fiil_cumle",
      "dk": 20
     },
     {
      "id": "u1-5b",
      "tur": "alistirma",
-     "ad": "Çalışma kitabı G",
+     "ad": "Cahier G : où est le verbe ?",
      "ac": "calisma:u01-calisma#g",
      "dk": 15
     },
     {
      "id": "u1-5c",
      "tur": "kelime",
-     "ad": "Yeni kelimeler: iş ve meslekler",
+     "ad": "Nouveaux mots : le travail, les métiers",
      "ac": "ders:u01-je-me-presente.md#kelime",
      "dk": 20,
-     "not": "meslek videosuyla"
+     "not": "avec la vidéo des métiers"
     },
     {
      "id": "u1-5d",
      "tur": "kart",
-     "ad": "Meslek kartları",
+     "ad": "Cartes : les métiers",
      "ac": "kart:meslek",
      "dk": 20
     },
     {
      "id": "u1-5e",
      "tur": "dinleme",
-     "ad": "Hikâye: *Murat à l'usine*",
+     "ad": "Histoire : *Murat à l'usine*",
      "ac": "oku",
      "dk": 15,
-     "not": "önce dinle, sonra oku"
+     "not": "écoute, puis lis"
     }
    ]
   },
   {
    "id": "u1b6",
-   "ad": "Olumsuz cümle: ne … pas",
-   "ozet": "Il n'est pas fatigué (✗ il n'es fatigue pas)",
+   "ad": "Ne … pas",
+   "ozet": "Il n'est pas fatigué",
    "kart": [
     "olumsuz"
    ],
@@ -226,29 +226,29 @@
     {
      "id": "u1-6a",
      "tur": "ders",
-     "ad": "Konu 7: ne … pas",
+     "ad": "Leçon 7 : ne … pas",
      "ac": "ders:u01-je-me-presente.md#olumsuz",
      "dk": 25,
-     "not": "önce video"
+     "not": "d'abord la vidéo"
     },
     {
      "id": "u1-6b",
      "tur": "alistirma",
-     "ad": "Çalışma kitabı H1–H2",
+     "ad": "Cahier H1–H2 : ne … pas",
      "ac": "calisma:u01-calisma#h1,h2",
      "dk": 20
     },
     {
      "id": "u1-6c",
      "tur": "kart",
-     "ad": "Olumsuz kartları",
+     "ad": "Cartes : ne … pas",
      "ac": "kart:olumsuz",
      "dk": 10
     },
     {
      "id": "u1-6d",
      "tur": "dinleme",
-     "ad": "Gerçek metin: *Profil de l'équipe*",
+     "ad": "Texte : *Profil de l'équipe*",
      "ac": "oku",
      "dk": 10
     }
@@ -256,8 +256,8 @@
   },
   {
    "id": "u1b7",
-   "ad": "İş yerinde kendini tanıtmak",
-   "ozet": "beş cümlelik tanıtım, TCF görev 1",
+   "ad": "Je me présente au travail",
+   "ozet": "cinq phrases, TCF tâche 1",
    "kart": [
     "hatirla",
     "yapi"
@@ -266,36 +266,36 @@
     {
      "id": "u1-7a",
      "tur": "ders",
-     "ad": "Konu 8: kendini tanıtmak",
+     "ad": "Leçon 8 : je me présente",
      "ac": "ders:u01-je-me-presente.md#tanitma",
      "dk": 25
     },
     {
      "id": "u1-7b",
      "tur": "dinleme",
-     "ad": "Hikâye: *Premier jour au bureau*",
+     "ad": "Histoire : *Premier jour au bureau*",
      "ac": "oku",
      "dk": 15
     },
     {
      "id": "u1-7c",
      "tur": "alistirma",
-     "ad": "Çalışma kitabı I–J",
+     "ad": "Cahier I–J : je me présente, les mots",
      "ac": "calisma:u01-calisma#i,j",
      "dk": 25
     },
     {
      "id": "u1-7d",
      "tur": "konusma",
-     "ad": "Konuş: kendini tanıt (1 dk, kaydet) ve Murat'la tanışma oyunu",
+     "ad": "À l'oral : présente-toi (1 min), puis parle avec Murat",
      "ac": "ders:u01-je-me-presente.md#konusma",
      "dk": 20,
-     "not": "iskelet derste"
+     "not": "le modèle est dans la leçon"
     },
     {
      "id": "u1-7e",
      "tur": "konusma",
-     "ad": "Claude ile: TCF görev 1, kendini tanıt",
+     "ad": "Avec Claude : TCF tâche 1, présentez-vous",
      "ac": "claude:tcf1",
      "dk": 10
     }
@@ -303,34 +303,34 @@
   },
   {
    "id": "u1b8",
-   "ad": "Büyük tekrar",
-   "ozet": "dikte, yazma, diyalog, Claude ile ilk gün",
+   "ad": "Grande révision",
+   "ozet": "dictée, écriture, dialogue",
    "isler": [
     {
      "id": "u1-8a",
      "tur": "alistirma",
-     "ad": "Çalışma kitabı K: dikte ve yazma",
+     "ad": "Cahier K : dictée et écriture",
      "ac": "calisma:u01-calisma#k",
      "dk": 25
     },
     {
      "id": "u1-8b",
      "tur": "ders",
-     "ad": "Formül özeti ve diyalog",
+     "ad": "En bref et dialogue",
      "ac": "ders:u01-je-me-presente.md#ozet",
      "dk": 15
     },
     {
      "id": "u1-8c",
      "tur": "konusma",
-     "ad": "Claude ile: ofiste ilk gün (Julie)",
+     "ad": "Avec Claude : premier jour au bureau (Julie)",
      "ac": "claude:Ünite 1 konuşması (alıştırma). Sen Julie'sin, Toronto'daki şirketimde yeni ekibimdeki Fransız bir analistsin; bugün benim ilk günüm. Önce vous ile tanış, birkaç sorudan sonra « On se tutoie ? » de ve tu'ya geç. Bana adımı, nereli olduğumu, nerede oturduğumu, mesleğimi, eşimi ve hangi dilleri konuştuğumu sor; bir iki soruyu olumsuz cevap vereceğim şekilde sor (ör. Tu es québécoise ?). Çok kısa, yavaş cümleler kullan; yalnız être, je m'appelle, j'habite, je viens de, ne … pas. Takılırsam ipucu ver. Seviyem A1 başı. Başlayalım.",
      "dk": 12
     },
     {
      "id": "u1-8d",
      "tur": "kart",
-     "ad": "Serbest çalış: Ünite 1 kartları",
+     "ad": "Toutes les cartes de l'unité",
      "ac": "serbest:1",
      "dk": 15
     }
@@ -338,15 +338,15 @@
   },
   {
    "id": "u1odev",
-   "ad": "Ödev",
+   "ad": "Devoir (ödev)",
    "isler": [
     {
      "id": "u1-odev",
      "tur": "odev",
-     "ad": "Ünite 1 ödevi",
+     "ad": "Devoir de l'unité 1",
      "ac": "sinav:u01-odev",
      "dk": 50,
-     "not": "süresiz · sessiz odada kaydet"
+     "not": "sans limite de temps"
     }
    ]
   },
@@ -357,10 +357,10 @@
     {
      "id": "u1-test",
      "tur": "test",
-     "ad": "Ünite 1 testi",
+     "ad": "Test de l'unité 1",
      "ac": "sinav:u01-test",
      "dk": 30,
-     "not": "TCF biçimi · süreli · kayıtlar bir kez"
+     "not": "format TCF · chaque document une seule fois"
     }
    ]
   }
